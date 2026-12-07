@@ -7,3 +7,4 @@
 | 2026-11-26 | nipa-palm-broom-sizes-guide | nipa palm broom |
 | 2026-11-30 | bamboo-garden-broom-buyer-guide | bamboo garden broom |
 | 2026-12-03 | hs-code-for-brooms-9603-10 | HS code for brooms |
+| 2026-12-07 | fob-vs-cif-importing-brooms-indonesia | FOB vs CIF |
