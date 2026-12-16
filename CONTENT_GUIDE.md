@@ -105,3 +105,6 @@ New photos: put them (resized ≤1600 px, EXIF stripped) in assets/ and add them
 18. Glossary: Indonesian broom names (sapu glagah, sapu rayung, sapu nypah, sapu lidi) and their trade names
 19. Seasonality of natural broom raw materials and planning orders
 20. Company news: new product information or catalogue updates (only when there is a real update)
+21. How to vet a grass broom supplier in Indonesia: questions to ask before your first order — primary: grass broom supplier Indonesia — importer checklist (company data, samples, spec sheet, packing photos, documents); no claims about our capacity or terms
+22. Broom export documents explained: commercial invoice, packing list, certificate of origin and plant-material questions — primary: broom export documents — what each document does and what to confirm with the buyer's customs broker; no certificate claims
+23. Wholesale natural brooms: building a mixed range of tiger grass, nipa palm and bamboo brooms — primary: wholesale natural brooms — matching each broom type to indoor, outdoor and retail segments and what to specify per type in one RFQ; no price, MOQ or lead time
